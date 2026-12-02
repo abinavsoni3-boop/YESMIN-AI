@@ -1,0 +1,1 @@
+YESMIN AI starter project files\n\n.github/workflows/build.yml\nREADME.md\nTERMUX_BUILD_GUIDE.md\napp/build.gradle.kts\napp/proguard-rules.pro\napp/src/main/AndroidManifest.xml\napp/src/main/java/com/yesmin/ai/MainActivity.kt\nbuild.gradle.kts\ngradle.properties\ngradle/wrapper/gradle-wrapper.properties\nsettings.gradle.kts\n
